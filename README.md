@@ -23,13 +23,14 @@ An firefox extension coded in javascript, click on the extension after you pin i
 
 
 ### How does it work?
-It works by first of all getting permission to view the current website URL, then it checks if the URL is valid or not. After that it checks it against Google's database  
-(Safe Browsing API.) Lastly with a few simple "if else' statements it checks if the URL is inside the database, if it is -> change background color to red and say the  
-link isn't safe, if it's not in the database -> change background color to green and while it cant guarantee safety it is a better sign. If it can't check it the background color turns gray and says that it couldn't check it.
+It works by first of all getting permission to view the current website URL, then it checks if the URL is valid or not. After that it checks it against Google's database
+(Safe Browsing API.) Lastly with a few simple "if else' statements it checks if the URL is inside the database, if it is -> change background color to red and say the
+link isn't safe, if it's not in the database -> change background color to green and while it cant guarantee safety it is a better sign. If it can't check it the background
+color turns gray and says that it couldn't check it.
 
 
 ### How can you install it?
-Since the API key is included in this folder (I used .gitignore so it isnt in this repo) if I were to publish this on the Firefox store for extensions anyone coulde  
+Since the API key is included in this folder (I used .gitignore so it isnt in this repo) if I were to publish this on the Firefox store for extensions anyone could
 hypothetically get the API key. Thus ill leave it as it is right now, if you want to install this extension follow these steps:
 
 1. clone the repo.
@@ -39,12 +40,12 @@ hypothetically get the API key. Thus ill leave it as it is right now, if you wan
 
 
 ### Privacy
-The URL of the current website you're on + any URL you might input inside the input box gets sent to Google so it can check it against its database. The Google Safe Browsing  
+The URL of the current website you're on + any URL you might input inside the input box gets sent to Google so it can check it against its database. The Google Safe Browsing
 API is for non commercial use only, which fits this project.
 
 
 ### What can it NOT do?
-It can NOT guarantee safety, as i said in the [description](#description) the intended use is not for real safety tests, this is a hobby of mine since i am interested in  
+It can NOT guarantee safety, as i said in the [description](#description) the intended use is not for real safety tests, this is a hobby of mine since i am interested in
 cyber security and programming in general. This is my first project in javascript (I only ever coded in Python before) and I have learned a lot about this language.
 
 
@@ -60,8 +61,8 @@ is small but its not 0 either. I would need to find a way to actually improve de
 
 
 ### How I built it/How I used AI to help:
-I didn't build this on my own, I used Claude AI (free tier on medium) to guide me and act as an tutor. I never copy pasted code without understanding it. What did happend   
-is that Claude gave me some snippets a few of them complete, I firstly got myself to understand the code snippet then wrote it in the file and completed the  snipper/debugged it myself. Thus i understand and can explain every part of my code. I also had it question me about the structure of the extension, my understanding of  programming and javascript, and sometimes got it to explain concepts to me when i got stuck. I understand every single line and word of code in this project. While AI can produce a bunch of code slop I believe if you use it to learn and only as a free private tutor & only use it for guidance. Then you're still learning and thats what matter.  
+I didn't build this on my own, I used Claude AI (free tier on medium) to guide me and act as an tutor. I never copy pasted code without understanding it. What did happend
+is that Claude gave me some snippets a few of them complete, I firstly got myself to understand the code snippet then wrote it in the file and completed the  snipper/debugged it myself. Thus i understand and can explain every part of my code. I also had it question me about the structure of the extension, my understanding of  programming and javascript, and sometimes got it to explain concepts to me when i got stuck. I understand every single line and word of code in this project. While AI can produce a bunch of code slop I believe if you use it to learn and only as a free private tutor & only use it for guidance. Then you're still learning and thats what matter.
 As for some other stuff I used VScode as my code editor, and I  haven't really used any libraries.
 
 
