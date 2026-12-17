@@ -1,9 +1,9 @@
 # Phishing Detector
 
 ## Description
-**DO NOT USE THIS FOR REAL SAFETY TESTS!!!** This is a project of mine, I never coded in javascript or made an extension at  
-all so this is me dipping my toes in a usecase i find intresting (Cyber Security). I used claude (free tier on medium) as a  
-tutor to guide me through this project. I did NOT copy paste slop code rather I had it question me on the structure and to  
+**DO NOT USE THIS FOR REAL SAFETY TESTS!!!** This is a project of mine, I never coded in javascript or made an extension at
+all so this is me dipping my toes in a usecase i find intresting (Cyber Security). I used claude (free tier on medium) as a
+tutor to guide me through this project. I did NOT copy paste slop code rather I had it question me on the structure and to
 ask about syntax (why is or = || ???).
 
 ## Contents:
