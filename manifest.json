@@ -1,0 +1,21 @@
+{
+  "description": "Bad link detector, hobby project of mine used to learn, do NOT use this for real safety tests",
+  "manifest_version": 3,
+  "name": "phishing detector",
+  "version": "1",
+  "action": {
+    "default_title": "Phishing detector",
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "https://safebrowsing.googleapis.com/*"
+  ],
+  "permissions": [
+    "activeTab"
+  ],
+  "icons": {
+    "32": "icons/icon32.png",
+    "64": "icons/icon64.png",
+    "128": "icons/icon.png"
+  }
+}
